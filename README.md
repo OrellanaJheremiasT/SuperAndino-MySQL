@@ -1,5 +1,9 @@
 # SuperAndino MySQL
 
+[![MySQL 8.4 LTS](https://img.shields.io/badge/MySQL-8.4%20LTS-4479A1?logo=mysql&logoColor=white)](sql/01_esquema.sql)
+[![Lenguaje SQL](https://img.shields.io/badge/Lenguaje-SQL-336791)](sql/)
+[![Pruebas con GitHub Actions](https://img.shields.io/badge/Pruebas-GitHub%20Actions-2088FF?logo=githubactions&logoColor=white)](.github/workflows/mysql.yml)
+
 Base de datos relacional para **SuperAndino**, una cadena ficticia de supermercados con cuatro sucursales. Centraliza las ventas en caja, el inventario por tienda, las compras a proveedores y los puntos de fidelización. El repositorio contiene el modelo SQL, los datos sintéticos y las pruebas de la demostración académica.
 
 ## Qué puedes hacer
